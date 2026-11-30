@@ -296,13 +296,13 @@
         "nixpkgs": "nixpkgs_6"
       },
       "locked": {
-        "lastModified": 1795934656,
-        "narHash": "sha256-xxa/oSXww8N4VjuP5q9Ua1wE1i+8qtbxcCwePlGyVB4=",
-        "rev": "85a5f501d206e83e386fbd31cdcd7629173ee078",
+        "lastModified": 1796023375,
+        "narHash": "sha256-CUX4GPVZY9+mthzh8zTDwh4KWMYNCa5QZF/E0zzyxls=",
+        "rev": "8689236c7e2da35d2fa4d69cc5db50220f745477",
         "type": "git",
         "url": "https://github.com/nix-community/nix-vscode-extensions.git",
         "ref": "refs/heads/master",
-        "revCount": 2374
+        "revCount": 2375
       },
       "original": {
         "type": "git",
@@ -350,13 +350,13 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1795897506,
-        "narHash": "sha256-8omOVUM/+vAkYC4l6/ahB3tEN8S4+nAvGnVrnP8Dw+Q=",
+        "lastModified": 1795959198,
+        "narHash": "sha256-HunDlGCH5bjca3BHwRWYAEysLtHazGhqteeKXWH04Pk=",
         "ref": "nixpkgs-unstable",
-        "rev": "9de57ddbd4f8f6001f08020a2db0187e2e499888",
+        "rev": "d9479961b0aad699cf4ab2f6b5b4d8751dabeaea",
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs.git",
-        "revCount": 1132187
+        "revCount": 1132592
       },
       "original": {
         "ref": "nixpkgs-unstable",
@@ -446,13 +446,13 @@
     },
     "nixpkgs_7": {
       "locked": {
-        "lastModified": 1795948494,
-        "narHash": "sha256-9sFkn0E6fyHVDyBOeYKN7qEGBFzTsbVG9INgh7MiDnM=",
+        "lastModified": 1796036265,
+        "narHash": "sha256-rnMDBJfIZknlPbAFfpLZy7k4ImYrRpIMhpdRVhtZS9M=",
         "ref": "release-26.11",
-        "rev": "4d50d69dbfacd5f2d8070cffd33d7cbbccb9cdfd",
+        "rev": "afbe0244eabe53f116169c2adb18e5dfcceb8e21",
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs.git",
-        "revCount": 1130056
+        "revCount": 1130159
       },
       "original": {
         "ref": "release-26.11",
@@ -468,13 +468,13 @@
         ]
       },
       "locked": {
-        "lastModified": 1795952975,
-        "narHash": "sha256-h7J6UY28bu0L00AmM0BXo7bItVtUUraTW+lqWjdGS+o=",
-        "rev": "b0ed26a602081388ff192e992701eef596465def",
+        "lastModified": 1796036710,
+        "narHash": "sha256-HRUOcVFvTMWa4XYANZ+O/r6g8ElQKuBCrJlQmk7eAdE=",
+        "rev": "712dbb480f35cf4b869f37fd141853cd85ac7a21",
         "type": "git",
         "url": "https://github.com/nix-community/NUR.git",
         "ref": "refs/heads/main",
-        "revCount": 55717
+        "revCount": 55806
       },
       "original": {
         "type": "git",
