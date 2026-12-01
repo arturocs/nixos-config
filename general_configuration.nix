@@ -240,6 +240,7 @@
   services.flatpak.uninstallUnmanaged = true;
   services.flatpak.packages = [
     "com.github.tchx84.Flatseal"
+    "com.stremio.Stremio"
     "org.frozen_bubble.frozen-bubble"
     "org.duckstation.DuckStation"
   ];
