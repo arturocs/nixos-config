@@ -22,6 +22,8 @@
     postman
     uv
     gh
+    gcc
+    llvmPackages.libcxxClang
 
     # Office
     libreoffice-qt
