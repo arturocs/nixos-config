@@ -2,9 +2,9 @@
   description = "My flake";
 
   inputs = {
-    nixpkgs.url = "git+https://github.com/NixOS/nixpkgs.git?ref=release-26.11";
+    nixpkgs.url = "git+https://github.com/NixOS/nixpkgs.git?ref=nixos-26.11";
     nixpkgs-unstable.url = "git+https://github.com/NixOS/nixpkgs.git?ref=nixpkgs-unstable";
-    home-manager.url = "git+https://github.com/nix-community/home-manager.git?ref=master";
+    home-manager.url = "git+https://github.com/nix-community/home-manager.git?ref=release-26.11";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
     nur = {
       url = "git+https://github.com/nix-community/NUR.git";
@@ -21,7 +21,7 @@
     };
     nix-flatpak.url = "git+https://github.com/gmodena/nix-flatpak.git?ref=refs/tags/latest";
     autofirma-nix = {
-      url = "git+https://github.com/nix-community/autofirma-nix.git?ref=develop";
+      url = "git+https://github.com/nix-community/autofirma-nix.git?ref=main";
       #url = "git+https://github.com/nix-community/autofirma-nix.git?ref=release-25.11";
       #inputs.nixpkgs.follows = "nixpkgs";
     };
