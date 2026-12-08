@@ -72,7 +72,7 @@
 
     # Other packages
     hydralauncher
-    unsloth-desktop
+    #unsloth-desktop
     heroic
   ];
 }

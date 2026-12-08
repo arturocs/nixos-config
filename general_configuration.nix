@@ -201,6 +201,7 @@
     extraPkgs = pkgs:
       with pkgs; [
         espeak-ng
+        libnghttp2
       ];
   };
   programs.fuse.userAllowOther = true;
