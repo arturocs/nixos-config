@@ -76,7 +76,8 @@
     tor-browser
     teams-for-linux
     freetube
-    transmission_4-qt6
+    #transmission_4-qt
+    qbittorrent
 
     # KDE applications
     kdePackages.kate
