@@ -24,7 +24,6 @@
     gh
     gcc
     llvmPackages.libcxxClang
-    inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.claude-desktop
     inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.claude-code
 
     # Office
