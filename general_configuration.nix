@@ -248,7 +248,7 @@
   services.lvm.enable = false;
 
   services.teamviewer = {
-    enable = true;
+    enable = false;
     package = pkgs-unstable.teamviewer;
   };
   services.system76-scheduler.enable = true;
