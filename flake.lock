@@ -520,11 +520,11 @@
     },
     "nixpkgs_7": {
       "locked": {
-        "lastModified": 1797125402,
-        "narHash": "sha256-slJytNvXdFu/FBQyRqqU1AQ5BKncl0tQv/tYfo0+hu0=",
+        "lastModified": 1797243615,
+        "narHash": "sha256-cYyke1a3amlesLdu33moyhg7741pkxk5mSHfta6kYyo=",
         "ref": "nixos-26.11",
-        "rev": "93e159b2eb4521db5e8710e175eec9cbbe4043c5",
-        "revCount": 1131959,
+        "rev": "58ac2f0e900fb9d4929b18f4e4c5864aeabeb978",
+        "revCount": 1132091,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs.git"
       },
@@ -542,11 +542,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797294104,
-        "narHash": "sha256-tX0hSNaVMcJ0yuN6eDeeqd2NHwD1MOCuPmK9wHGfVw4=",
+        "lastModified": 1797332839,
+        "narHash": "sha256-iYr2bKuQIqe5/n5HUmz4WbvDQvuYVUTVoMNUmnSENm0=",
         "ref": "refs/heads/main",
-        "rev": "71cba58ede0605d3044f2fec48dc6d7cb5466307",
-        "revCount": 57121,
+        "rev": "45523256f43c7727282b797356317475758389c7",
+        "revCount": 57162,
         "type": "git",
         "url": "https://github.com/nix-community/NUR.git"
       },
