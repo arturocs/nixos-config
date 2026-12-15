@@ -39,6 +39,18 @@
     #opencode-desktop
     (vscode-with-extensions.override
       {
+        # nixpkgs autoPatchelfHook appends a webkitgtk RUNPATH to every ELF,
+        # which corrupts the static-pie tgrep binary bundled with the Copilot
+        # SDK (segfaults in __memcpy_fwd on startup). Use nixpkgs' tgrep
+        # instead; autoPatchelf skips symlinks.
+        vscode = vscode.overrideAttrs (old: {
+          postInstall =
+            (old.postInstall or "")
+            + ''
+              ln -sf ${tgrep}/bin/tgrep \
+                $out/lib/vscode/resources/app/node_modules/@microsoft/copilot-sdk-linux-x64/tgrep/bin/linux-x64/tgrep
+            '';
+        });
         vscodeExtensions =
           (with vscode-extensions; [
             jnoortheen.nix-ide
