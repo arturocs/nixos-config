@@ -31,7 +31,13 @@
   # networking.interfaces.wlp12s0.useDHCP = false;
 
   #networking.networkmanager.wifi.backend = "iwd";
-  boot.kernelParams = ["iwlmvm.power_scheme=1"];
+  # WiFi card is a MediaTek MT7922 (mt7921e driver), not Intel, so iwlmvm options have no effect.
+  # PCIe ASPM on this card is known to cut throughput roughly in half on Linux.
+  boot.extraModprobeConfig = ''
+    options mt7921e disable_aspm=1
+    # Skip firmware Country Location Control limits; kernel regdb (ES) still applies. May disable 6 GHz.
+    options mt7921_common disable_clc=1
+  '';
   # Enable OpenGL
   hardware.graphics.enable = true;
   hardware.nvidia-container-toolkit.enable = true;
