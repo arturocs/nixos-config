@@ -19,19 +19,6 @@
   boot.tmp.tmpfsSize = "75%";
   networking.hostName = "desktop"; # Define your hostname.
 
-  # networking.bonds.bond0 = {
-  #   interfaces = ["enp11s0" "wlp12s0"];
-  #   driverOptions = {
-  #     mode = "balance-alb";
-  #     miimon = "100";
-  #   };
-  # };
-
-  # networking.interfaces.bond0.useDHCP = true;
-  # networking.interfaces.enp11s0.useDHCP = false;
-  # networking.interfaces.wlp12s0.useDHCP = false;
-
-  #networking.networkmanager.wifi.backend = "iwd";
   # WiFi card is a MediaTek MT7922 (mt7921e driver), not Intel, so iwlmvm options have no effect.
   # PCIe ASPM on this card is known to cut throughput roughly in half on Linux.
   boot.extraModprobeConfig = ''
