@@ -59,7 +59,6 @@
     distrobox
     inputs.nix-alien.packages.${pkgs.stdenv.hostPlatform.system}.nix-alien
     dwarfs
-    mat2
 
     # Multimedia
     gimp

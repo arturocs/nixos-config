@@ -86,5 +86,6 @@
     hydralauncher
     #unsloth-desktop
     heroic
+    mat2
   ];
 }
