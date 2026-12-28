@@ -19,13 +19,7 @@
       kernelModuleMakeFlags = config.boot.kernelPackages.kernelModuleMakeFlags;
       callPackage = path: args:
         (pkgs-unstable.callPackage path args).overrideAttrs (old: {
-          postPatch =
-            (old.postPatch or "")
-            + ''
-              if grep -q 'RTLNX_VER_MIN(7,3,0)' src/VBox/Additions/linux/sharedfolders/dirops.c; then
-                patch -p1 < ${virtualboxKernel74Patch}
-              fi
-            '';
+          patches = (old.patches or []) ++ [virtualboxKernel74Patch];
         });
     };
 in {
