@@ -15,9 +15,9 @@
         "narHash": "sha256-xZVi+/XcrNwOINKZpnx5LUDObLzY2KVPU0RgR6HGF0w=",
         "ref": "main",
         "rev": "2b0ce08adeb15681061943aac32be936183731be",
+        "revCount": 699,
         "type": "git",
-        "url": "https://github.com/nix-community/autofirma-nix.git",
-        "revCount": 699
+        "url": "https://github.com/nix-community/autofirma-nix.git"
       },
       "original": {
         "ref": "main",
@@ -191,13 +191,13 @@
         ]
       },
       "locked": {
-        "lastModified": 1798379587,
-        "narHash": "sha256-j0uGuRRORJIchOcBw1/06AR+0T2idoqSL1+RKg534Ok=",
+        "lastModified": 1798557078,
+        "narHash": "sha256-XPuF1O8pJPhSQf6oWBFROy2AvwzpNk4UUcANKglFFGI=",
         "ref": "release-26.11",
-        "rev": "c122f642a321c80f75ddc9d0748c347c5c77b03c",
+        "rev": "aa0a6b14241f00d344e1a56a9992a61be71b335a",
+        "revCount": 7666,
         "type": "git",
-        "url": "https://github.com/nix-community/home-manager.git",
-        "revCount": 7665
+        "url": "https://github.com/nix-community/home-manager.git"
       },
       "original": {
         "ref": "release-26.11",
@@ -252,11 +252,11 @@
       "locked": {
         "lastModified": 1797383178,
         "narHash": "sha256-+xKGJrMfnZoULnfLqq3a5jSpIb0C5g8hfizyvRV73/c=",
-        "rev": "2311081fa41e4af13d942a5240f4a3cedc4f1db0",
-        "type": "git",
-        "url": "https://github.com/thiagokokada/nix-alien.git",
         "ref": "refs/heads/master",
-        "revCount": 431
+        "rev": "2311081fa41e4af13d942a5240f4a3cedc4f1db0",
+        "revCount": 431,
+        "type": "git",
+        "url": "https://github.com/thiagokokada/nix-alien.git"
       },
       "original": {
         "type": "git",
@@ -269,9 +269,9 @@
         "narHash": "sha256-OsZ/I7v3ArCrk0XOUvkiU1dFtGtE1qZTHRGjvBXIKUU=",
         "ref": "refs/tags/latest",
         "rev": "f1f045fc8b35ff59f88982c1752d3f3a42ca6a61",
+        "revCount": 123,
         "type": "git",
-        "url": "https://github.com/gmodena/nix-flatpak.git",
-        "revCount": 123
+        "url": "https://github.com/gmodena/nix-flatpak.git"
       },
       "original": {
         "ref": "refs/tags/latest",
@@ -331,11 +331,11 @@
       "locked": {
         "lastModified": 1771143544,
         "narHash": "sha256-hnApcv/55630/y7MPU7zgWYSStxj9IpnEfgxl/qpLj0=",
-        "rev": "181c1c61eab79130879257550dba0b36bd6bb8c9",
-        "type": "git",
-        "url": "https://github.com/snowfallorg/nix-software-center.git",
         "ref": "refs/heads/main",
-        "revCount": 100
+        "rev": "181c1c61eab79130879257550dba0b36bd6bb8c9",
+        "revCount": 100,
+        "type": "git",
+        "url": "https://github.com/snowfallorg/nix-software-center.git"
       },
       "original": {
         "type": "git",
@@ -424,13 +424,13 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1798263493,
-        "narHash": "sha256-Xzd94Vb2UCVgPn2bCJ3LAsga+oRiIb8/d8sUdNqcZNY=",
+        "lastModified": 1798555731,
+        "narHash": "sha256-L3FzVy5Ykkx7hHbhPXbuKmeta08R90UNctUd+XT9ass=",
         "ref": "nixpkgs-unstable",
-        "rev": "dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0",
+        "rev": "6c59ec34264d197018d9025e28ee7dbfca99c74b",
+        "revCount": 1154723,
         "type": "git",
-        "url": "https://github.com/NixOS/nixpkgs.git",
-        "revCount": 1152040
+        "url": "https://github.com/NixOS/nixpkgs.git"
       },
       "original": {
         "ref": "nixpkgs-unstable",
@@ -567,11 +567,11 @@
       "locked": {
         "lastModified": 1797184887,
         "narHash": "sha256-Z0iM55+w5aV4in4HWxaW59f2GmDpcpD6imwwUJmgbzg=",
-        "rev": "d6a5bbf2124e734318b295fc6ed482611bf210dc",
-        "type": "git",
-        "url": "https://github.com/nix-community/plasma-manager.git",
         "ref": "refs/heads/trunk",
-        "revCount": 328
+        "rev": "d6a5bbf2124e734318b295fc6ed482611bf210dc",
+        "revCount": 328,
+        "type": "git",
+        "url": "https://github.com/nix-community/plasma-manager.git"
       },
       "original": {
         "type": "git",
