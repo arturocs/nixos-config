@@ -146,6 +146,12 @@
   programs.autofirma = {
     enable = true;
     firefoxIntegration.enable = true;
+    # Workaround: los certificados raíz de EADTrust (CIF B85626240) ya no coinciden con los hashes
+    # fijados en autofirma-nix y rompen el build. Se excluye solo ese proveedor del truststore.
+    # Quitar cuando upstream actualice los hashes.
+    truststore.package = inputs.autofirma-nix.packages.${pkgs.stdenv.hostPlatform.system}.autofirma-truststore.override (old: {
+      govTrustedCerts = builtins.filter (cert: cert.meta.trusted.provider.cif != "B85626240") old.govTrustedCerts;
+    });
   };
 
   # The FNMT certificate configurator
