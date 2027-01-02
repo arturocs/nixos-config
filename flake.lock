@@ -191,11 +191,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798557078,
-        "narHash": "sha256-XPuF1O8pJPhSQf6oWBFROy2AvwzpNk4UUcANKglFFGI=",
+        "lastModified": 1798732879,
+        "narHash": "sha256-KfJZkyUMtOu1ktSzQ5/lIkfHbPC+oCgNRpyiIbhRy8c=",
         "ref": "release-26.11",
-        "rev": "aa0a6b14241f00d344e1a56a9992a61be71b335a",
-        "revCount": 7666,
+        "rev": "0a8b6a3c81b1f10d5a1647229df97e0fbf57a421",
+        "revCount": 7667,
         "type": "git",
         "url": "https://github.com/nix-community/home-manager.git"
       },
@@ -222,6 +222,26 @@
         "type": "github"
       }
     },
+    "laminix": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796331463,
+        "narHash": "sha256-98/bW15sZWR7oF4swHdjezSVoaH6MRMfv0iLYDdEtCg=",
+        "owner": "jackboykin",
+        "repo": "laminix",
+        "rev": "3f670013bb2c112691a3d4ad920071c41527eff2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "jackboykin",
+        "repo": "laminix",
+        "type": "github"
+      }
+    },
     "llm-agents": {
       "inputs": {
         "bun2nix": "bun2nix",
@@ -230,11 +250,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1798603979,
-        "narHash": "sha256-uYNxu3HWOX0GzMJNvDzgvmCrnIJzj2/y29p1T5or6q0=",
+        "lastModified": 1798889785,
+        "narHash": "sha256-KoGdUy7yhind5iGxERfzWf0Xg4O/xy1XyJ5m445ZOnk=",
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "rev": "d4e4fd67b8c300be9b78c478fc98297132bc0f2f",
+        "rev": "63ee6d990d1cd28e4c58f75ae83eaee81b8895e7",
         "type": "github"
       },
       "original": {
@@ -370,11 +390,11 @@
         "nixpkgs": "nixpkgs_6"
       },
       "locked": {
-        "lastModified": 1798609729,
-        "narHash": "sha256-QUcEwqCQAhKmqShXTLPACAvq4e8ZHhXNG0BLm6XCG+I=",
+        "lastModified": 1798868291,
+        "narHash": "sha256-51hdousWV7LB859yuXRZtYhcRnGoPjULzpMvHcgLoFY=",
         "ref": "refs/heads/master",
-        "rev": "3620d945ddb3403c063a6edecb6cf43c7d14153a",
-        "revCount": 2404,
+        "rev": "c42e7d60df2733973523e1dc99cbe029f0caba14",
+        "revCount": 2407,
         "type": "git",
         "url": "https://github.com/nix-community/nix-vscode-extensions.git"
       },
@@ -424,11 +444,11 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1798613536,
-        "narHash": "sha256-rI7bDbY2rfK1YowuoHYtnbwXe7WD2nwa+HBCUgoArbw=",
+        "lastModified": 1798699736,
+        "narHash": "sha256-xQAWkXG5n1Reh5VymMyQsbUHhemRqeKTVYo7jw7jr1o=",
         "ref": "nixpkgs-unstable",
-        "rev": "c844c734907996d0ba3628f9b4815934b41e6248",
-        "revCount": 1155442,
+        "rev": "2996381a2e5e795cb45c4fa0d24255d4684a71f1",
+        "revCount": 1156100,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs.git"
       },
@@ -520,11 +540,11 @@
     },
     "nixpkgs_7": {
       "locked": {
-        "lastModified": 1798525466,
-        "narHash": "sha256-AV/dLwfn0HGrHFC0+CuFF8jTvdygZOooMIMN8dcycwc=",
+        "lastModified": 1798703951,
+        "narHash": "sha256-nQAwnpTmcUIDa69zhFZA75nCjxIBDa08l4Eq1ZQAhQ0=",
         "ref": "nixos-26.11",
-        "rev": "2b3e32f383b898dd2d63f0133062d3f176925674",
-        "revCount": 1133445,
+        "rev": "32495c760d5d963a175b0048d9447612acc3574f",
+        "revCount": 1133933,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs.git"
       },
@@ -542,11 +562,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798644372,
-        "narHash": "sha256-yu/NWS8q8/8H8VtToJU/GP1/W0excpTnAFMEKDUBel8=",
+        "lastModified": 1798895148,
+        "narHash": "sha256-Eqm0DOgVce+fV1yUQ3Xftd7SEXzvIO7tE/IAP455TFw=",
         "ref": "refs/heads/main",
-        "rev": "50f366aab4b15b394dc3840c30cf642ed8abd3d3",
-        "revCount": 58445,
+        "rev": "00d91bcad042c779d22197ee73103a3713041bae",
+        "revCount": 58731,
         "type": "git",
         "url": "https://github.com/nix-community/NUR.git"
       },
@@ -582,6 +602,7 @@
       "inputs": {
         "autofirma-nix": "autofirma-nix",
         "home-manager": "home-manager_2",
+        "laminix": "laminix",
         "llm-agents": "llm-agents",
         "nix-alien": "nix-alien",
         "nix-flatpak": "nix-flatpak",
@@ -601,11 +622,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798621785,
-        "narHash": "sha256-1jZdLsenuY5nvU7+WCqmy65/XgqZNudenUdmkUj7R/0=",
+        "lastModified": 1798880216,
+        "narHash": "sha256-Kq5mLmYJn29ls8f1JzucGCC2BJc6a70wMkhVkoRRsSw=",
         "ref": "refs/heads/master",
-        "rev": "dc0ed2f6afc305ab037ef68366c83e51af2ad3bf",
-        "revCount": 2413,
+        "rev": "93a5aa0ef31fd52f347bcb5b2c10e822f7fd636b",
+        "revCount": 2416,
         "type": "git",
         "url": "https://github.com/oxalica/rust-overlay.git"
       },
