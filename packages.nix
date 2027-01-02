@@ -6,10 +6,13 @@
 }: {
   environment.systemPackages = with pkgs; [
     # Development tools
-    (python315.override {
+    # Workaround: la documentación HTML de Python 3.15.3 no compila (Sphinx no encuentra
+    # search_scorer.js). Se quita solo `doc`, que NixOS instala automáticamente.
+    # Quitar removeAttrs cuando nixpkgs lo arregle.
+    (removeAttrs (python315.override {
       enableOptimizations = true;
       reproducibleBuild = false;
-    })
+    }) ["doc"])
     (rust-bin.stable.latest.default.override {
       extensions = ["rust-src"];
       targets = ["x86_64-unknown-linux-musl"];
