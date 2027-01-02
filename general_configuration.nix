@@ -15,10 +15,12 @@
     home-manager.nixosModules.home-manager
     inputs.nix-flatpak.nixosModules.nix-flatpak
     inputs.autofirma-nix.nixosModules.default
+    inputs.laminix.nixosModules.default
+
     ./packages.nix
     ./unstable_packages.nix
     #./stupid_packages.nix
-    ./plasma_overlay.nix
+    #./plasma_overlay.nix
     ./appimages.nix
   ];
   #boot.kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-latest-lto;
@@ -305,6 +307,7 @@
   environment.sessionVariables = {
     DISTROBOX_INIT_PATH = "/etc/distrobox-init";
   };
+  environment.laminix.enable = true;
   # This value determines the NixOS release from which the default
   # settings for stateful data, like file locations and database versions
   # on your system were taken. It‘s perfectly fine and recommended to leave
